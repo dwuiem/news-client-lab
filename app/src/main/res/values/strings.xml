@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">News Client</string>
+    <string name="feed_title">Лента новостей</string>
+    <string name="refresh">Обновить</string>
+    <string name="loading">Загрузка…</string>
+    <string name="empty_feed">Новостей пока нет</string>
+    <string name="error_generic">Не удалось загрузить новости</string>
+    <string name="showing_cached">Показаны сохранённые новости</string>
+    <string name="read_more">Читать дальше</string>
+</resources>
